@@ -1,0 +1,74 @@
+* {
+    font-family: "Shadows Into Light", cursive;
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+main {
+    
+    background-image: linear-gradient(#9575CD, #683ab7);
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+main>form {
+    background-color: #ffffff;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    gap: 10px;
+    border-radius: 6px;
+    min-width: 300px;
+}
+
+main>form>h1{
+    color: #673AB7;
+}
+
+main>form>div {
+    /* background-color: fuchsia; */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 5px;
+}
+
+main>form>div>#primeiro-numero,
+main>form>div>#segundo-numero {
+    width: 90%;
+    height: 30px;
+    color: rgba(0, 0, 0, 0.418);
+    border: #673AB7 solid 2px;
+    border-radius: 4px;
+    padding-left: 10px;
+}
+
+main>form>div>select {
+    width: 90%;
+    height: 30px;
+    border: #673AB7 solid 2px;
+    border-radius: 4px;
+    padding-left: 10px;
+}
+
+main>form>div>button {
+    width: 70%;
+    height: 30px;
+    border: none;
+    border-radius: 6px;
+    background-color: #9575CD;
+    color: #ffffff;
+}
